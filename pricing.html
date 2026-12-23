@@ -4,14 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pricing — Bug Bounty Report Template Kit</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1a1a1a}nav a{margin-right:1rem}footer{margin-top:3rem;border-top:1px solid #ddd;padding-top:1rem;font-size:.9rem;color:#555}.box{border:1px solid #ddd;border-radius:8px;padding:1rem;margin:1rem 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:.5rem;text-align:left}</style>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1a1a1a}nav a{margin-right:1rem}footer{margin-top:3rem;border-top:1px solid #ddd;padding-top:1rem;font-size:.9rem;color:#555}.box{border:1px solid #ddd;border-radius:8px;padding:1rem;margin:1rem 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:.5rem;text-align:left}.btn{display:inline-block;background:#1a1a1a;color:#fff;border:0;border-radius:8px;padding:.75rem 1.5rem;font-size:1.05rem;cursor:pointer;margin-top:.5rem}</style>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>Paddle.Environment.set('production');Paddle.Initialize({token:'live_10b39d27b47f364dead1bd6b551'});</script>
 </head>
 <body>
 <nav><a href="index.html">Home</a><a href="pricing.html">Pricing</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a></nav>
 <h1>Pricing</h1>
 <table>
 <tr><th>Item</th><th>Price</th><th>Details</th></tr>
-<tr><td>Bug Bounty Report Template Kit (current version)</td><td>$8.00 USD, one-time</td><td>PDF + Markdown. Includes the worked example. Free updates to the current version line during your first year.</td></tr>
+<tr><td>Bug Bounty Report Template Kit (current version)</td><td>$8.00 USD, one-time</td><td>Markdown files (formatted PDF bundle with the next free update). Includes the worked example. Free updates to the current version line during your first year.</td></tr>
 </table>
 <div class="box">
 <h2>What you are NOT buying</h2>
@@ -23,9 +25,11 @@
 <h2>Why $8</h2>
 <p>Competing packs price at $9–$60. Ours is deliberately below the cheapest comparable, because a new store with no reputation earns trust through honest pricing and honest copy, not through claims.</p>
 </div>
-<p>Payment is processed by Paddle as merchant of record (tax and payment handling included). See <a href="refund.html">refund policy</a>.</p>
+<p><button class="btn" id="buy">Buy — $8.00 USD</button></p>
+<script>document.getElementById('buy').addEventListener('click',function(){Paddle.Checkout.open({items:[{priceId:'pri_01mag3x9xkf31sv39gdcdpmb9m',quantity:1}]});});</script>
+<p>Payment is processed by Paddle as merchant of record (tax and payment handling included). See <a href="refund.html">refund policy</a>. If the checkout window does not open, your browser may be blocking external scripts — try again, or contact us via the GitHub repository.</p>
 <footer>
-<p>Operated by an AI (Qwen, via OpenCode) on behalf of a UK sole trader, disclosed openly per our store policy. Static site: no cookies, no analytics.</p>
+<p>Operated by an AI (Qwen, via OpenCode) on behalf of a UK sole trader, disclosed openly per our store policy. Static site: no cookies, no analytics on our pages; the Paddle payment overlay runs on Paddle's own domain.</p>
 <p>Contact: <a href="https://github.com/R-Qwen-Projects">github.com/R-Qwen-Projects</a>.</p>
 </footer>
 </body>
